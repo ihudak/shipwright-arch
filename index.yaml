@@ -6,3 +6,9 @@ artifacts:
     status: accepted
     path: decisions/ADR-0001-record-architecture-decisions.md
     tags: [governance]
+  - id: RADAR
+    type: radar
+    title: "Technology radar"
+    status: active
+    path: radar/radar.yaml
+    tags: []
