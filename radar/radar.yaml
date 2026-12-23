@@ -1,0 +1,73 @@
+# The technologies in use, chosen or turned down, each in one ring:
+# adopt (in use, the default choice), trial (use it on one feature and report), assess (look into it, do not ship it),
+# hold (start nothing new with it), retire (remove it).
+# Supporting packages are left out: type packages, build and test helpers, and add-ons of a listed entry. Add an entry
+# for anything a design chooses between, or that a second package here already does.
+# Versions are as declared at: shipwright 4f3247fdb (2026-12-24), ai-containers ce4d525 (2026-12-23)
+entries:
+  - name: "Node.js"
+    ring: adopt
+    quadrant: languages-frameworks
+    components: ["shipwright"]
+    note: "^20.19.0 || ^22.13.0 || >=24.0.0 (node)"
+    source: "shipwright scripts/mermaid/package.json:7"
+  - name: "jsdom"
+    ring: adopt
+    quadrant: languages-frameworks
+    components: ["shipwright"]
+    note: "29.1.1"
+    source: "shipwright scripts/mermaid/package.json:10"
+  - name: "marked"
+    ring: adopt
+    quadrant: languages-frameworks
+    components: ["shipwright"]
+    note: "16.4.2"
+    source: "shipwright scripts/mermaid/package.json:11"
+  - name: "Python"
+    ring: adopt
+    quadrant: languages-frameworks
+    components: ["shipwright"]
+    note: "the plugins' bundled scripts"
+    source: "named by the architect, 2026-12-24"
+  - name: "Bash"
+    ring: adopt
+    quadrant: languages-frameworks
+    components: ["ai-containers", "shipwright"]
+    note: "the scripts that build and run the containers, and repository checks"
+    source: "named by the architect, 2026-12-24"
+  - name: "Mermaid"
+    ring: adopt
+    quadrant: tools
+    components: ["shipwright"]
+    note: "11.17.2"
+    source: "shipwright scripts/mermaid/package.json:12"
+  - name: "Ubuntu"
+    ring: adopt
+    quadrant: platforms
+    components: ["ai-containers"]
+    note: "24.04"
+    source: "ai-containers Dockerfile:1"
+  - name: "Alpine Linux"
+    ring: adopt
+    quadrant: platforms
+    components: ["ai-containers"]
+    note: "3.25 (alpine)"
+    source: "ai-containers Dockerfile.seed:12"
+  - name: "Docker"
+    ring: adopt
+    quadrant: platforms
+    components: ["ai-containers"]
+    note: "the container engine its scripts call"
+    source: "named by the architect, 2026-12-24"
+  - name: "Claude Code plugins"
+    ring: adopt
+    quadrant: platforms
+    components: ["shipwright"]
+    note: "the format its plugins and marketplace are published in"
+    source: "named by the architect, 2026-12-24"
+  - name: "GitHub Actions"
+    ring: adopt
+    quadrant: platforms
+    components: ["ai-containers", "shipwright"]
+    note: "CI workflows"
+    source: "named by the architect, 2026-12-24"

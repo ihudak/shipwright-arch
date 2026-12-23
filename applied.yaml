@@ -1,0 +1,6 @@
+# Written by /apply-decisions: what each decision changed in the chapters, or why it needed none.
+applied:
+  - source: ADR-0001
+    digest: c2d5a19bb63e0971
+    outcome: applied
+    chapters: [README.md]
