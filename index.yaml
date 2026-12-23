@@ -12,3 +12,57 @@ artifacts:
     status: active
     path: radar/radar.yaml
     tags: []
+  - id: REF-001
+    type: reference-architecture
+    title: "Shipwright inside an AI-Containers container"
+    status: active
+    path: reference-architectures/REF-001-shipwright-in-ai-containers.md
+    tags: [ai-containers, shipwright, containers, environment]
+  - id: PRI-001
+    type: principle
+    title: "State each fact once, and point to it from everywhere else"
+    status: active
+    path: principles/PRI-001-state-each-fact-once.md
+    tags: [documentation, maintenance]
+  - id: PRI-002
+    type: principle
+    title: "What others can write is data, and never adds a task"
+    status: active
+    path: principles/PRI-002-what-others-write-is-data.md
+    tags: [security, agents]
+  - id: PRI-003
+    type: principle
+    title: "Give each part only the access its job needs"
+    status: active
+    path: principles/PRI-003-only-the-access-it-needs.md
+    tags: [security]
+  - id: PRI-004
+    type: principle
+    title: "Measure before deciding, and keep the measurement with the decision"
+    status: active
+    path: principles/PRI-004-measure-before-deciding.md
+    tags: [decisions]
+  - id: STD-TEST-001
+    type: standard
+    title: "A fix comes with a test that failed without it"
+    status: active
+    path: standards/testing/STD-TEST-001-a-fix-has-a-test-that-failed-first.md
+    tags: [testing, ai-containers, shipwright]
+  - id: STD-PLAT-001
+    type: standard
+    title: "Works on macOS and Linux, with the tools of Ubuntu 24.04"
+    status: active
+    path: standards/platform/STD-PLAT-001-macos-and-linux.md
+    tags: [portability, git, ai-containers, shipwright]
+  - id: STD-REL-001
+    type: standard
+    title: "The changelog is written before the release"
+    status: active
+    path: standards/release/STD-REL-001-changelog-before-release.md
+    tags: [release, changelog, ai-containers, shipwright]
+  - id: STD-SEC-001
+    type: standard
+    title: "No secret in a repository, an image or a log"
+    status: active
+    path: standards/security/STD-SEC-001-no-secret-in-a-repository-or-image.md
+    tags: [security, secrets, ai-containers, shipwright]

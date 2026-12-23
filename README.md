@@ -1,6 +1,6 @@
 # Shipwright architecture
 
-The organisation-level architecture of Shipwright: the technology radar, standards, principles, patterns and architecture decision records (ADRs) that every requirement, specification and design has to respect.
+The organisation-level architecture of the Shipwright family, which is Shipwright and AI-Containers: the technology radar, standards, principles, patterns and architecture decision records (ADRs) that every requirement, specification and design has to respect.
 
 ## What lives where
 
@@ -42,7 +42,7 @@ The radar's rings are `adopt` (in use, the default choice), `trial` (use it on o
 ## Ids
 
 - ADRs: `ADR-NNNN`, numbered in order and never reused.
-- Standards: `STD-<AREA>-NNN`, the area in capitals. Patterns: `PAT-NNN`. Principles: `PRI-NNN`. Reference architectures: `REF-NNN`.
+- Standards: `STD-<AREA>-NNN`, the area, or a short form of it, in capitals. Patterns: `PAT-NNN`. Principles: `PRI-NNN`. Reference architectures: `REF-NNN`.
 - Radar entries: their name.
 - Team decisions, cited from here: `<KEY>-AD<N>`, the decision `N` of the ARD whose key is `<KEY>`.
 
