@@ -50,10 +50,10 @@ artifacts:
     tags: [testing, ai-containers, shipwright]
   - id: STD-PLAT-001
     type: standard
-    title: "Works on macOS and Linux, with the tools of Ubuntu 24.04"
+    title: "Works on every system we support, with the tools it comes with"
     status: active
-    path: standards/platform/STD-PLAT-001-macos-and-linux.md
-    tags: [portability, git, ai-containers, shipwright]
+    path: standards/platform/STD-PLAT-001-supported-systems.md
+    tags: [portability, git, ci, ai-containers, shipwright]
   - id: STD-REL-001
     type: standard
     title: "The changelog is written before the release"
