@@ -34,6 +34,4 @@ sources:
 
 ## Known gaps
 
-- With Ubuntu 24.04's git, three of Shipwright's self-test cases fail, all about partial clones (shipwright `docs/superpowers/to-fix.md`, OLD-GIT-PARTIAL).
-- Shipwright's nightly runs on the Linux systems, and its fixed machine for pull requests, are being added.
 - AI-Containers has no Mac in its CI. The run on a Mac is made by hand (ai-containers `docs/contributing.md:61`).
