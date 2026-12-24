@@ -8,6 +8,8 @@ sources:
   - "ai-containers docs/configuration.md, variables table"
   - "ai-containers docs/security.md, Security model (restricted mode)"
   - "shipwright README.md, Prerequisites"
+  - "SHIP-1-AD4"
+  - "SHIP-1 ARD § Stack & invariants"
 ---
 # REF-001: Shipwright inside an AI-Containers container
 
@@ -59,7 +61,7 @@ Source: ai-containers `docs/configuration.md`, variables table; shipwright `READ
 
 | Tool | Shipwright needs | The image has |
 |---|---|---|
-| git | 2.23; 2.31 with a git filter such as Git LFS; 2.43 for session-branch mode | Ubuntu 24.04's, 2.43 |
+| git | 2.23; 2.31 with a git filter such as Git LFS; 2.43 for session-branch mode; a newer one than 2.23, which `README.md` does not name yet, to make a *What's new* page from the default branch of the specs with the run's own commit merged into it; where git cannot compute that merge, or it has a conflict, the run saves what it changed in the specs, changes no page and says why (SHIP-1-AD4) | Ubuntu 24.04's, 2.43 |
 | bash | 5 | Ubuntu 24.04's, 5.2 |
 | Python | 3.11 | installed through pyenv |
 | jq | for the status line and `/workflows-core:diagnose-session` | yes |
@@ -81,3 +83,4 @@ The first two are new with this page, from the product architect, 2026-12-24, an
 
 - A path exported in the person's shell profile wins over the one a project's container sets (ai-containers `README.md`, First, three decisions). Nothing warns when a container so gets the specs repository of another project.
 - glab is not in the image. The `gitlab` component only opens the network for GitLab.com (ai-containers `docs/components/bitbucket-gitlab.md:8`).
+- Shipwright does not make a *What's new* page from the default branch of the specs with the run's own commit merged into it yet (SHIP-1-AD4). The *Prerequisites* of its `README.md` have to name the git version this needs, and say that without it a run saves the note and changes no page, and do neither yet (SHIP-1 ARD § Stack & invariants). Looked for in shipwright `plugins/docs-workflows/` and `README.md:48` at f9ac20e58.
