@@ -4,3 +4,252 @@ applied:
     digest: c2d5a19bb63e0971
     outcome: applied
     chapters: [README.md]
+  - source: SHIP-1-AD1
+    digest: 1044550da6b6a7b1
+    outcome: applied
+    chapters: [PRI-001]
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD4
+    digest: feebf013310ea0b5
+    outcome: applied
+    chapters: [REF-001]
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD10
+    digest: 89e631ce9db245d5
+    outcome: not-needed
+    note: "One branch name and one commit for one kind of run in the specs; no chapter speaks of branch names."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD13
+    digest: 570f5227c50bb696
+    outcome: applied
+    chapters: [PRI-001]
+    note: "The five statements on the form of the head, and on which notes count as read, stay with the team."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD14
+    digest: 3f01b890e2ffa215
+    outcome: applied
+    chapters: [PRI-001]
+    note: "Statements 3 to 6 of its rule stay with the team, as the program's own behaviour."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD15
+    digest: c9b041993abee8a1
+    outcome: not-needed
+    note: "Which run may write which feature's text on a What's new page; no chapter speaks of it."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD16
+    digest: 0f0e3610f298e975
+    outcome: not-needed
+    note: "How the program recognises an edited What's new page or feature file; no chapter speaks of checksums or edited pages."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD17
+    digest: 5d105bc43a7661d4
+    outcome: not-needed
+    note: "How runs for What's new find an open pull request; REF-001 already lists gh as recommended and glab as optional, which this keeps."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD18
+    digest: d05de0dd54957956
+    outcome: not-needed
+    note: "It binds what runs write for What's new alone; its one general part, an address without any credential, is in STD-SEC-001 already."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD19
+    digest: b9a41eab3cffa1e7
+    outcome: not-needed
+    note: "Which notes one release run lists and names; no chapter speaks of it."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD20
+    digest: 235850d62c9d842b
+    outcome: not-needed
+    note: "It applies PRI-002 to the text of a note on a page; the principle holds as it stands."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD21
+    digest: 50e3a9c7cb9b7a92
+    outcome: not-needed
+    note: "It binds /docs-workflows:release-notes and the What's new files of /docs-workflows:docs-write; no chapter speaks of checkouts."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD22
+    digest: 35bba78bf234c11a
+    outcome: not-needed
+    note: "How a What's new page names its feature files; the include mechanism it uses is in the radar, from SHIP-1-AD23."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1-AD23
+    digest: 3f58baa584447248
+    outcome: applied
+    chapters: [RADAR]
+    note: "The radar holds the choice and its conditions; how the program checks a site's settings and the files it names stays with the team, as its own behaviour."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: e17b0336e001d269
+    outcome: not-needed
+    note: It says why this ARD has no contracts between components.
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 2b14b8f2d7793ad5
+    outcome: not-needed
+    note: "Where this PRD's work lands inside Shipwright's plugins."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 0ba1114b7b130ac5
+    outcome: not-needed
+    note: "Where this PRD's work lands inside Shipwright's plugins."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 1bf458a8b99680ec
+    outcome: not-needed
+    note: "Where this PRD's work lands inside Shipwright's plugins."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: d8aa874df2713f0e
+    outcome: not-needed
+    note: "Where this PRD's work lands inside Shipwright's plugins."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 4d853ba195e158d1
+    outcome: not-needed
+    note: "Where this PRD's work lands inside Shipwright's plugins."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 70671f32b2b04baf
+    outcome: not-needed
+    note: "Where this PRD's work lands inside Shipwright's plugins."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: af1b13e97d42e937
+    outcome: not-needed
+    note: Which texts and diagrams this PRD has to change.
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 8e9ebfd5a5212df3
+    outcome: not-needed
+    note: "A diagram of this feature's own flow; what it shows beyond the feature is carried by SHIP-1-AD1 and SHIP-1-AD14."
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD § Cross-repo / component approach
+    digest: 0873d5aa70aeb6c0
+    outcome: not-needed
+    note: "A diagram of how a What's new page is made up."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: 1ee7d978839f40e3
+    outcome: applied
+    chapters: [REF-001, STD-PLAT-001]
+    note: "That the program uses Python's standard library alone, and tests for the newer git before it uses it, stays with the team."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: e9ea51f3469e358b
+    outcome: not-needed
+    note: "The self-test of one program; its general part, a check that finds no file fails, is in STD-TEST-001 already."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: 35a818faa863f08e
+    outcome: applied
+    chapters: [STD-REL-001]
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: 1bacbf7a829a048e
+    outcome: applied
+    chapters: [STD-SEC-001]
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: f09de3199d5395c7
+    outcome: not-needed
+    note: "It answers for this program what PRI-002 asks of a design; the principle holds as it stands."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: e7039c8f003e425f
+    outcome: not-needed
+    note: "It names the access of one command, as PRI-003 asks; REF-001 says already that the docs-workflows commands write the documentation repository and need it writable."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: 173d102cf298e713
+    outcome: not-needed
+    note: "It applies the family's existing practice for coupled releases to this PRD; no chapter speaks of coupled releases, and none says otherwise."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Stack & invariants"
+    digest: 3a16064d39925644
+    outcome: not-needed
+    note: "It applies checks that Shipwright's own CI already makes; no chapter speaks of documentation pages, and none says otherwise."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 9c47c863fe490bdf
+    outcome: not-needed
+    note: "What an older version does with this feature's files."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: dd483de30b20acd6
+    outcome: not-needed
+    note: How one conflict in a release file is resolved.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 1247f14214eb8103
+    outcome: not-needed
+    note: "How one conflict on a What's new page is resolved."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: a12380f1dfae25a8
+    outcome: not-needed
+    note: How one conflict over a removed list is resolved.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 8032449339be887f
+    outcome: not-needed
+    note: How one conflict on a released page is resolved.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: c446f735263593e2
+    outcome: not-needed
+    note: "What a formatter does to this feature's checksums."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: d561e2c35964d789
+    outcome: not-needed
+    note: "What happens to a What's new page when a site's settings change."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 1e24322a2eee319d
+    outcome: not-needed
+    note: "What happens to a feature's text without a note."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: fd4eb167a92cf2e7
+    outcome: not-needed
+    note: The order of two merges of this feature.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: a6ad676d0415219e
+    outcome: not-needed
+    note: When a corrected note reaches the page.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 797b093d996148e7
+    outcome: not-needed
+    note: How one conflict in the generated navigation is resolved.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 2c4a2cbf7c21cef1
+    outcome: not-needed
+    note: A limit of the times in SHIP-1-AD15.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 1207e258879cea09
+    outcome: not-needed
+    note: A limit of SHIP-1-AD17.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 8a7e6416655bcea0
+    outcome: not-needed
+    note: How SHIP-1-AD17 counts a local branch.
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: 5de6428e08dcc783
+    outcome: not-needed
+    note: "What this feature's runs do in a container; that the documentation is read only by default, and how to make it writable, is in REF-001 already."
+    specs: ihudak/shipwright-specs
+  - source: "SHIP-1 ARD § Edge cases & risks"
+    digest: b0ca5a36a9276e0e
+    outcome: not-needed
+    note: A cost of this feature that its design weighs.
+    specs: ihudak/shipwright-specs
+  - source: SHIP-1 ARD review
+    digest: 45927368dd679ca5
+    outcome: applied
+    chapters: [RADAR]
+    specs: ihudak/shipwright-specs

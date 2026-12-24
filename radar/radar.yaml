@@ -41,6 +41,18 @@ entries:
     components: ["shipwright"]
     note: "11.17.2"
     source: "shipwright scripts/mermaid/package.json:12"
+  - name: "MkDocs"
+    ring: adopt
+    quadrant: tools
+    components: ["ai-containers", "shipwright"]
+    note: "builds the documentation sites `/docs-init` sets up, installed through mkdocs-material"
+    source: "SHIP-1 ARD § Open questions; shipwright plugins/docs-workflows/references/docs-workflow/scaffold-tree.md:593; ai-containers docs/components/mkdocs.md:3; ring by the product architect, 2026-12-24"
+  - name: "pymdownx.snippets"
+    ring: adopt
+    quadrant: tools
+    components: ["shipwright"]
+    note: "the one way a *What's new* page includes files, chosen over mkdocs-include-markdown-plugin, and only where every build of the site that shows the page switches it on with the same snippets folder inside the repository; every other site gets the text in the page"
+    source: "SHIP-1-AD23; SHIP-1 ARD § Open questions; ring by the product architect, 2026-12-24"
   - name: "Ubuntu"
     ring: adopt
     quadrant: platforms
